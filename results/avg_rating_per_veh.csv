@@ -1,0 +1,8 @@
+VehicleType,total_bookings,avg_rating
+Auto,6543,2.693
+Mini,6470,2.689
+Bike,6728,2.68
+"Prime Sedan",6622,2.666
+"Prime Plus",6739,2.65
+eBike,6575,2.673
+"Prime SUV",6632,2.679
